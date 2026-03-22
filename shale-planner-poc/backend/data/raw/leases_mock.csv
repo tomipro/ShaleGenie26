@@ -1,0 +1,81 @@
+lease_id,lease_name,operator,county,field_name,latitude,longitude
+TXL-2001,Spraberry Unit 1,Permian Ridge,Midland,Spraberry,31.981037,-102.097050
+TXL-2002,Wolfcamp Unit 2,Lone Star Energy,Martin,Wolfcamp,32.034727,-101.981953
+TXL-2003,Bone Spring Unit 3,Blue Coyote,Reeves,Bone Spring,31.896964,-101.900086
+TXL-2004,Delaware Unit 4,High Plains Operating,Upton,Delaware,32.179989,-102.133087
+TXL-2005,Cline Unit 5,Mesa Drift,Howard,Cline,31.805072,-102.071765
+TXL-2006,Spraberry Unit 6,Longhorn Shale,Midland,Spraberry,32.021064,-101.779788
+TXL-2007,Wolfcamp Unit 7,Permian Ridge,Martin,Wolfcamp,31.897487,-102.018883
+TXL-2008,Bone Spring Unit 8,Lone Star Energy,Reeves,Bone Spring,32.119655,-101.959216
+TXL-2009,Delaware Unit 9,Blue Coyote,Upton,Delaware,31.855959,-101.926463
+TXL-2010,Cline Unit 10,High Plains Operating,Howard,Cline,32.192508,-102.198612
+TXL-2011,Spraberry Unit 11,Mesa Drift,Midland,Spraberry,31.817838,-102.043586
+TXL-2012,Wolfcamp Unit 12,Longhorn Shale,Martin,Wolfcamp,32.038418,-101.848569
+TXL-2013,Bone Spring Unit 13,Permian Ridge,Reeves,Bone Spring,31.925506,-102.030134
+TXL-2014,Delaware Unit 14,Lone Star Energy,Upton,Delaware,32.083994,-101.954399
+TXL-2015,Cline Unit 15,Blue Coyote,Howard,Cline,31.804815,-101.872959
+TXL-2016,Spraberry Unit 16,High Plains Operating,Midland,Spraberry,32.101524,-102.134315
+TXL-2017,Wolfcamp Unit 17,Mesa Drift,Martin,Wolfcamp,31.766935,-101.991058
+TXL-2018,Bone Spring Unit 18,Longhorn Shale,Reeves,Bone Spring,32.068951,-101.838653
+TXL-2019,Delaware Unit 19,Permian Ridge,Upton,Delaware,31.986753,-101.998095
+TXL-2020,Cline Unit 20,Lone Star Energy,Howard,Cline,32.091640,-101.947443
+TXL-2021,Spraberry Unit 21,Blue Coyote,Midland,Spraberry,31.865563,-101.853385
+TXL-2022,Wolfcamp Unit 22,High Plains Operating,Martin,Wolfcamp,32.166262,-102.099658
+TXL-2023,Bone Spring Unit 23,Mesa Drift,Reeves,Bone Spring,31.757943,-102.026746
+TXL-2024,Delaware Unit 24,Longhorn Shale,Upton,Delaware,32.001877,-101.773860
+TXL-2025,Cline Unit 25,Permian Ridge,Howard,Cline,31.971898,-102.074030
+TXL-2026,Spraberry Unit 26,Lone Star Energy,Midland,Spraberry,32.121456,-101.900046
+TXL-2027,Wolfcamp Unit 27,Blue Coyote,Martin,Wolfcamp,31.850596,-101.917872
+TXL-2028,Bone Spring Unit 28,High Plains Operating,Reeves,Bone Spring,32.163226,-102.107311
+TXL-2029,Delaware Unit 29,Mesa Drift,Upton,Delaware,31.761486,-102.028328
+TXL-2030,Cline Unit 30,Longhorn Shale,Howard,Cline,32.029994,-101.853789
+TXL-2031,Spraberry Unit 31,Permian Ridge,Midland,Spraberry,32.000751,-102.060931
+TXL-2032,Wolfcamp Unit 32,Lone Star Energy,Martin,Wolfcamp,32.102184,-101.925515
+TXL-2033,Bone Spring Unit 33,Blue Coyote,Reeves,Bone Spring,31.806081,-101.903523
+TXL-2034,Delaware Unit 34,High Plains Operating,Upton,Delaware,32.159090,-102.025409
+TXL-2035,Cline Unit 35,Mesa Drift,Howard,Cline,31.770167,-102.049937
+TXL-2036,Spraberry Unit 36,Longhorn Shale,Midland,Spraberry,31.952682,-101.806851
+TXL-2037,Wolfcamp Unit 37,Permian Ridge,Martin,Wolfcamp,31.923284,-101.954673
+TXL-2038,Bone Spring Unit 38,Lone Star Energy,Reeves,Bone Spring,32.091403,-101.987828
+TXL-2039,Delaware Unit 39,Blue Coyote,Upton,Delaware,31.832827,-101.923316
+TXL-2040,Cline Unit 40,High Plains Operating,Howard,Cline,32.175538,-102.154311
+TXL-2041,Spraberry Unit 41,Mesa Drift,Midland,Spraberry,31.777135,-101.984298
+TXL-2042,Wolfcamp Unit 42,Longhorn Shale,Martin,Wolfcamp,32.019379,-101.823032
+TXL-2043,Bone Spring Unit 43,Permian Ridge,Reeves,Bone Spring,31.929810,-102.091593
+TXL-2044,Delaware Unit 44,Lone Star Energy,Upton,Delaware,32.100841,-101.982557
+TXL-2045,Cline Unit 45,Blue Coyote,Howard,Cline,31.851784,-101.913231
+TXL-2046,Spraberry Unit 46,High Plains Operating,Midland,Spraberry,32.090486,-102.103209
+TXL-2047,Wolfcamp Unit 47,Mesa Drift,Martin,Wolfcamp,31.819378,-102.040049
+TXL-2048,Bone Spring Unit 48,Longhorn Shale,Reeves,Bone Spring,31.983232,-101.742291
+TXL-2049,Delaware Unit 49,Permian Ridge,Upton,Delaware,31.934514,-102.077036
+TXL-2050,Cline Unit 50,Lone Star Energy,Howard,Cline,32.062284,-101.954829
+TXL-2051,Spraberry Unit 51,Blue Coyote,Midland,Spraberry,31.851020,-101.824821
+TXL-2052,Wolfcamp Unit 52,High Plains Operating,Martin,Wolfcamp,32.191451,-102.175779
+TXL-2053,Bone Spring Unit 53,Mesa Drift,Reeves,Bone Spring,31.781820,-102.053338
+TXL-2054,Delaware Unit 54,Longhorn Shale,Upton,Delaware,32.039149,-101.841208
+TXL-2055,Cline Unit 55,Permian Ridge,Howard,Cline,31.995278,-102.127489
+TXL-2056,Spraberry Unit 56,Lone Star Energy,Midland,Spraberry,32.064177,-101.915278
+TXL-2057,Wolfcamp Unit 57,Blue Coyote,Martin,Wolfcamp,31.865525,-101.933747
+TXL-2058,Bone Spring Unit 58,High Plains Operating,Reeves,Bone Spring,32.177745,-102.102862
+TXL-2059,Delaware Unit 59,Mesa Drift,Upton,Delaware,31.730431,-102.043124
+TXL-2060,Cline Unit 60,Longhorn Shale,Howard,Cline,32.054549,-101.803735
+TXL-2061,Spraberry Unit 61,Permian Ridge,Midland,Spraberry,31.915620,-101.998744
+TXL-2062,Wolfcamp Unit 62,Lone Star Energy,Martin,Wolfcamp,32.114311,-101.933537
+TXL-2063,Bone Spring Unit 63,Blue Coyote,Reeves,Bone Spring,31.856330,-101.891940
+TXL-2064,Delaware Unit 64,High Plains Operating,Upton,Delaware,32.172463,-102.157102
+TXL-2065,Cline Unit 65,Mesa Drift,Howard,Cline,31.796931,-101.998963
+TXL-2066,Spraberry Unit 66,Longhorn Shale,Midland,Spraberry,32.011592,-101.817523
+TXL-2067,Wolfcamp Unit 67,Permian Ridge,Martin,Wolfcamp,31.928336,-102.076337
+TXL-2068,Bone Spring Unit 68,Lone Star Energy,Reeves,Bone Spring,32.124529,-101.950629
+TXL-2069,Delaware Unit 69,Blue Coyote,Upton,Delaware,31.838537,-101.904084
+TXL-2070,Cline Unit 70,High Plains Operating,Howard,Cline,32.130980,-102.158161
+TXL-2071,Spraberry Unit 71,Mesa Drift,Midland,Spraberry,31.799702,-101.990406
+TXL-2072,Wolfcamp Unit 72,Longhorn Shale,Martin,Wolfcamp,32.007342,-101.875143
+TXL-2073,Bone Spring Unit 73,Permian Ridge,Reeves,Bone Spring,31.932007,-102.101291
+TXL-2074,Delaware Unit 74,Lone Star Energy,Upton,Delaware,32.099769,-101.892582
+TXL-2075,Cline Unit 75,Blue Coyote,Howard,Cline,31.865354,-101.863312
+TXL-2076,Spraberry Unit 76,High Plains Operating,Midland,Spraberry,32.130309,-102.149885
+TXL-2077,Wolfcamp Unit 77,Mesa Drift,Martin,Wolfcamp,31.767602,-102.012498
+TXL-2078,Bone Spring Unit 78,Longhorn Shale,Reeves,Bone Spring,32.021897,-101.870063
+TXL-2079,Delaware Unit 79,Permian Ridge,Upton,Delaware,31.958619,-102.088968
+TXL-2080,Cline Unit 80,Lone Star Energy,Howard,Cline,32.063689,-101.919132

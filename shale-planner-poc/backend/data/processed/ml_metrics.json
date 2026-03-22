@@ -1,0 +1,59 @@
+{
+  "model_type": "RandomForestRegressor",
+  "trained_at": "2026-03-22T21:46:06.585217+00:00",
+  "training_rows": 80,
+  "target_name": "target_12mo_oil_bbl",
+  "random_split": {
+    "mae": 22660.205166555326,
+    "rmse": 27052.93556057321,
+    "r2": -0.15094856357654596
+  },
+  "time_split": {
+    "mae": 20268.500479914073,
+    "rmse": 23874.405121658856,
+    "r2": 0.022031832160452347
+  },
+  "feature_importances": [
+    {
+      "feature": "num__nearby_avg_12mo_oil_3km",
+      "importance": 0.18155538549403663
+    },
+    {
+      "feature": "num__longitude",
+      "importance": 0.14101341182236354
+    },
+    {
+      "feature": "num__local_density_score",
+      "importance": 0.13364346006862535
+    },
+    {
+      "feature": "num__latitude",
+      "importance": 0.13242021399783566
+    },
+    {
+      "feature": "num__nearest_lease_distance_m",
+      "importance": 0.08956094480017128
+    },
+    {
+      "feature": "cat__operator_Permian Ridge",
+      "importance": 0.07495414539831913
+    },
+    {
+      "feature": "num__nearby_max_12mo_oil_3km",
+      "importance": 0.06039035528461405
+    },
+    {
+      "feature": "num__nearby_avg_12mo_oil_1km",
+      "importance": 0.03414324370257427
+    },
+    {
+      "feature": "num__nearby_lease_count_3km",
+      "importance": 0.028746469782635092
+    },
+    {
+      "feature": "num__field_avg_12mo_oil",
+      "importance": 0.028126319051856145
+    }
+  ],
+  "notes": "This model estimates 12-month cumulative oil from historical lease context and spatial analogs. It does not represent subsurface physics or guarantee drilling outcomes."
+}
